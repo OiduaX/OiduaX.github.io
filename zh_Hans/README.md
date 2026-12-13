@@ -16,3 +16,8 @@ Oidua 可检测现场录音的 BPM，并深度分析所选歌曲。即时呈现�
 
 注：不支持受 DRM 保护的歌曲（如 Apple Music 流媒体音乐）。
 
+
+### 下载
+
+[![前往 App Store 下载](../_assets/Download_on_the_App_Store_Badge_CNSC_RGB_blk_092917.svg "前往App Store 下载")](https://apps.apple.com/cn/app/aidem/id6832183548)
+[![前往 Mac App Store 下载](../_assets/Download_on_the_Mac_App_Store_Badge_CNSC_RGB_blk_092917.svg "前往 Mac App Store 下载")](https://apps.apple.com/cn/app/aidem/id6832183548)

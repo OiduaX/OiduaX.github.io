@@ -16,3 +16,8 @@ It is more accurate than manually tapping to tell the BPM, especially for fast s
 
 Note: DRM-protected songs (e.g., Apple Music streams) are not supported.
 
+
+### Download
+
+[![Download on the App Store](./_assets/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg "Download on the App Store")](https://apps.apple.com/us/app/aidem/id6832183548) [![Download on the Mac App Store](./_assets/Download_on_the_Mac_App_Store_Badge_US-UK_RGB_blk_092917.svg "Download on the Mac App Store")](https://apps.apple.com/us/app/aidem/id6832183548)
+
